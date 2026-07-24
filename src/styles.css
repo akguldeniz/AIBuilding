@@ -80,9 +80,9 @@ textarea {
 }
 
 .brand img {
-  width: clamp(150px, 17vw, 230px);
-  max-height: 58px;
-  height: auto;
+  width: auto;
+  height: clamp(56px, 6vw, 78px);
+  object-fit: contain;
 }
 
 .site-header nav {
@@ -533,7 +533,9 @@ form {
 }
 
 .contact-panel img {
-  width: min(260px, 100%);
+  width: auto;
+  max-width: min(260px, 100%);
+  height: auto;
   margin-bottom: 24px;
 }
 
@@ -593,7 +595,9 @@ footer {
 }
 
 footer img {
-  width: 190px;
+  width: auto;
+  max-width: 190px;
+  height: auto;
 }
 
 footer nav {
@@ -737,7 +741,7 @@ footer > p {
   }
 
   .brand img {
-    width: 142px;
+    height: 52px;
   }
 
   h1 {
