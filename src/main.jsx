@@ -11,6 +11,10 @@ const navItems = [
   ['Contact', 'contact'],
 ];
 
+const phoneDisplay = '07938 624358';
+const phoneHref = 'tel:+447938624358';
+const businessAddress = '28 Churchill Lane, Ellesmere Port, Cheshire, CH65 4DE';
+
 const services = [
   {
     title: 'Painting',
@@ -163,6 +167,7 @@ function App() {
             <div className="hero-actions">
               <a className="button primary" href="#contact">Get a Free Quote</a>
               <a className="button secondary" href="#services">Our Services</a>
+              <a className="button ghost" href={phoneHref}>Call {phoneDisplay}</a>
             </div>
             <div className="trust-strip" aria-label="Service highlights">
               <span>Professional workmanship</span>
@@ -268,7 +273,10 @@ function App() {
             <h2>Planning Your Next Property Project?</h2>
             <p>Contact Al &amp; Ko Building LTD to discuss your requirements and request a quote.</p>
           </div>
-          <a className="button light" href="#contact">Send an Enquiry</a>
+          <div className="cta-actions">
+            <a className="button light" href={phoneHref}>Call {phoneDisplay}</a>
+            <a className="button outline-light" href="#contact">Send an Enquiry</a>
+          </div>
         </section>
 
         <section className="section contact" id="contact">
@@ -282,7 +290,16 @@ function App() {
               <img src="/logo.png" alt="Al & Ko Building LTD logo" />
               <h3>Al &amp; Ko Building LTD</h3>
               <p>Painting, decorating, tiling, welding, pipe fitting and cleaning for residential and commercial properties.</p>
-              <p className="contact-note">No phone number, email address or business address was supplied in the readable project assets, so none has been added.</p>
+              <div className="contact-details" aria-label="Business contact details">
+                <a href={phoneHref}>
+                  <span>Phone</span>
+                  {phoneDisplay}
+                </a>
+                <address>
+                  <span>Address</span>
+                  {businessAddress}
+                </address>
+              </div>
             </div>
             <form
               name="quote"
@@ -331,6 +348,8 @@ function App() {
         <div>
           <img src="/logo.png" alt="Al & Ko Building LTD logo" />
           <p>Painting, decorating, tiling, welding, pipe fitting and cleaning services.</p>
+          <p><a href={phoneHref}>{phoneDisplay}</a></p>
+          <p>{businessAddress}</p>
         </div>
         <nav aria-label="Footer navigation">
           {navItems.map(([label, id]) => (
