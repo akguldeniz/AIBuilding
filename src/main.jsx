@@ -19,37 +19,37 @@ const services = [
   {
     title: 'Painting',
     icon: 'PT',
-    image: '/images/_2.jpg',
+    image: 'images/_2.jpg',
     text: 'Interior and exterior painting for homes, rental properties and commercial spaces, with careful preparation and tidy finishing.',
   },
   {
     title: 'Decorating',
     icon: 'DC',
-    image: '/images/_10.jpg',
+    image: 'images/_10.jpg',
     text: 'Practical decorating support for refreshed interiors, clean lines and a finish that suits the space.',
   },
   {
     title: 'Tiling',
     icon: 'TL',
-    image: '/images/_6.jpg',
+    image: 'images/_6.jpg',
     text: 'Wall and floor tiling for kitchens, bathrooms and other suitable areas, fitted with attention to detail.',
   },
   {
     title: 'Welding',
     icon: 'WL',
-    image: '/images/_1.jpg',
+    image: 'images/_1.jpg',
     text: 'Property-related welding for suitable repair, fabrication and practical maintenance requirements.',
   },
   {
     title: 'Pipe Fitting',
     icon: 'PF',
-    image: '/images/_7.jpg',
+    image: 'images/_7.jpg',
     text: 'Pipework installation, fitting and associated maintenance tasks for suitable property requirements.',
   },
   {
     title: 'Cleaning',
     icon: 'CL',
-    image: '/images/_12.jpg',
+    image: 'images/_12.jpg',
     text: 'General and property-related cleaning completed with care, clear communication and respect for the space.',
   },
 ];
@@ -64,24 +64,24 @@ const benefits = [
 ];
 
 const gallery = [
-  ['Welding & metal work', '/images/_1.jpg', 'Welder working on metal fabrication'],
-  ['Painting preparation', '/images/_2.jpg', 'Paint brush applying a fresh wall finish'],
-  ['Interior improvement', '/images/_3.jpg', 'Freshly improved open-plan interior space'],
-  ['Property maintenance', '/images/_4.jpg', 'Clean modern interior after property work'],
-  ['Exterior property care', '/images/_5.jpg', 'Residential exterior and driveway improvement setting'],
-  ['Tiling & flooring', '/images/_6.jpg', 'Flooring work being fitted with a drill'],
-  ['Pipe fitting', '/images/_7.jpg', 'Exposed pipework arranged along a wall'],
-  ['Decorating work', '/images/_8.jpg', 'Tradesperson smoothing an interior wall'],
-  ['Pipework installation', '/images/_9.jpg', 'White pipework and fittings on an interior wall'],
-  ['Painting', '/images/_10.jpg', 'Painter using a roller on a high interior wall'],
-  ['Surface preparation', '/images/_11.jpg', 'Close-up of sanding or preparation work'],
-  ['Cleaning', '/images/_12.jpg', 'Cleaner sanitising a bathroom fixture'],
-  ['Building fabric', '/images/_13.jpg', 'Detailed residential building frontage'],
-  ['Welding repair', '/images/_14.jpg', 'Welding sparks during metal repair work'],
-  ['Maintenance tools', '/images/_15.jpg', 'Trade tools prepared for property maintenance'],
-  ['Commercial cleaning', '/images/_16.jpg', 'Cleaning equipment in a commercial interior'],
-  ['Exterior cleaning', '/images/_17.jpg', 'Pressure washing an exterior wall surface'],
-  ['Renovation preparation', '/images/_18.jpg', 'Interior renovation space with decorating equipment'],
+  ['Welding & metal work', 'images/_1.jpg', 'Welder working on metal fabrication'],
+  ['Painting preparation', 'images/_2.jpg', 'Paint brush applying a fresh wall finish'],
+  ['Interior improvement', 'images/_3.jpg', 'Freshly improved open-plan interior space'],
+  ['Property maintenance', 'images/_4.jpg', 'Clean modern interior after property work'],
+  ['Exterior property care', 'images/_5.jpg', 'Residential exterior and driveway improvement setting'],
+  ['Tiling & flooring', 'images/_6.jpg', 'Flooring work being fitted with a drill'],
+  ['Pipe fitting', 'images/_7.jpg', 'Exposed pipework arranged along a wall'],
+  ['Decorating work', 'images/_8.jpg', 'Tradesperson smoothing an interior wall'],
+  ['Pipework installation', 'images/_9.jpg', 'White pipework and fittings on an interior wall'],
+  ['Painting', 'images/_10.jpg', 'Painter using a roller on a high interior wall'],
+  ['Surface preparation', 'images/_11.jpg', 'Close-up of sanding or preparation work'],
+  ['Cleaning', 'images/_12.jpg', 'Cleaner sanitising a bathroom fixture'],
+  ['Building fabric', 'images/_13.jpg', 'Detailed residential building frontage'],
+  ['Welding repair', 'images/_14.jpg', 'Welding sparks during metal repair work'],
+  ['Maintenance tools', 'images/_15.jpg', 'Trade tools prepared for property maintenance'],
+  ['Commercial cleaning', 'images/_16.jpg', 'Cleaning equipment in a commercial interior'],
+  ['Exterior cleaning', 'images/_17.jpg', 'Pressure washing an exterior wall surface'],
+  ['Renovation preparation', 'images/_18.jpg', 'Interior renovation space with decorating equipment'],
 ];
 
 const process = [
@@ -131,7 +131,7 @@ function App() {
     <>
       <header className={`site-header ${scrolled ? 'is-scrolled' : ''}`}>
         <a className="brand" href="#home" onClick={closeMenu} aria-label="Al & Ko Building LTD home">
-          <img src="/logo.png" alt="Al & Ko Building LTD logo" />
+          <img src="logo.png" alt="Al & Ko Building LTD logo" />
         </a>
         <button
           className="menu-toggle"
@@ -177,7 +177,7 @@ function App() {
             </div>
           </div>
           <div className="hero-media" aria-label="Property improvement exterior">
-            <img src="/images/_5.jpg" alt="Modern residential property exterior" />
+            <img src="images/_5.jpg" alt="Modern residential property exterior" />
             <div className="diagonal-panel"></div>
           </div>
         </section>
@@ -196,7 +196,7 @@ function App() {
                 The company brings multiple practical services together, helping customers discuss painting, decorating, tiling, welding, pipe fitting and cleaning requirements through one organised point of contact.
               </p>
             </div>
-            <img src="/images/_18.jpg" alt="Interior renovation area prepared for decorating work" loading="lazy" />
+            <img src="images/_18.jpg" alt="Interior renovation area prepared for decorating work" loading="lazy" />
           </div>
         </section>
 
@@ -287,7 +287,7 @@ function App() {
           </div>
           <div className="contact-grid">
             <div className="contact-panel">
-              <img src="/logo.png" alt="Al & Ko Building LTD logo" />
+              <img src="logo.png" alt="Al & Ko Building LTD logo" />
               <h3>Al &amp; Ko Building LTD</h3>
               <p>Painting, decorating, tiling, welding, pipe fitting and cleaning for residential and commercial properties.</p>
               <div className="contact-details" aria-label="Business contact details">
@@ -346,7 +346,7 @@ function App() {
 
       <footer>
         <div>
-          <img src="/logo.png" alt="Al & Ko Building LTD logo" />
+          <img src="logo.png" alt="Al & Ko Building LTD logo" />
           <p>Painting, decorating, tiling, welding, pipe fitting and cleaning services.</p>
           <p><a href={phoneHref}>{phoneDisplay}</a></p>
           <p>{businessAddress}</p>
