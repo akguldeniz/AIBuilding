@@ -13,6 +13,8 @@ const navItems = [
 
 const phoneDisplay = '07938 624358';
 const phoneHref = 'tel:+447938624358';
+const emailAddress = 'qlper.k46@gmail.com';
+const emailHref = `mailto:${emailAddress}`;
 const businessAddress = '28 Churchill Lane, Ellesmere Port, Cheshire, CH65 4DE';
 
 const services = [
@@ -267,7 +269,7 @@ function App() {
           </div>
           <div className="cta-actions">
             <a className="button light" href={phoneHref}>Call {phoneDisplay}</a>
-            <a className="button outline-light" href="#contact">Send an Enquiry</a>
+            <a className="button outline-light" href={emailHref}>Email Us</a>
           </div>
         </section>
 
@@ -286,6 +288,10 @@ function App() {
                 <a href={phoneHref}>
                   <span>Phone</span>
                   {phoneDisplay}
+                </a>
+                <a href={emailHref}>
+                  <span>Email</span>
+                  {emailAddress}
                 </a>
                 <address>
                   <span>Address</span>
@@ -341,6 +347,7 @@ function App() {
           <img src="logo.png" alt="Al & Ko Building LTD logo" />
           <p>Painting, decorating, tiling, welding, pipe fitting and cleaning services.</p>
           <p><a href={phoneHref}>{phoneDisplay}</a></p>
+          <p><a href={emailHref}>{emailAddress}</a></p>
           <p>{businessAddress}</p>
         </div>
         <nav aria-label="Footer navigation">
