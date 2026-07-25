@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import './styles.css';
 
@@ -31,19 +31,19 @@ const services = [
   {
     title: 'Tiling',
     icon: 'TL',
-    image: 'images/_6.jpg',
-    text: 'Wall and floor tiling for kitchens, bathrooms and other suitable areas, fitted with attention to detail.',
+    image: 'images/work/work_02.jpg',
+    text: 'Wall and floor tiling for kitchens, bathrooms and other suitable areas, including careful floor preparation and fitting.',
   },
   {
     title: 'Welding',
     icon: 'WL',
-    image: 'images/_1.jpg',
+    image: 'images/work/work_10.jpg',
     text: 'Property-related welding for suitable repair, fabrication and practical maintenance requirements.',
   },
   {
     title: 'Pipe Fitting',
     icon: 'PF',
-    image: 'images/_7.jpg',
+    image: 'images/work/work_08.jpg',
     text: 'Pipework installation, fitting and associated maintenance tasks for suitable property requirements.',
   },
   {
@@ -64,24 +64,19 @@ const benefits = [
 ];
 
 const gallery = [
-  ['Welding & metal work', 'images/_1.jpg', 'Welder working on metal fabrication'],
-  ['Painting preparation', 'images/_2.jpg', 'Paint brush applying a fresh wall finish'],
-  ['Interior improvement', 'images/_3.jpg', 'Freshly improved open-plan interior space'],
-  ['Property maintenance', 'images/_4.jpg', 'Clean modern interior after property work'],
-  ['Exterior property care', 'images/_5.jpg', 'Residential exterior and driveway improvement setting'],
-  ['Tiling & flooring', 'images/_6.jpg', 'Flooring work being fitted with a drill'],
-  ['Pipe fitting', 'images/_7.jpg', 'Exposed pipework arranged along a wall'],
-  ['Decorating work', 'images/_8.jpg', 'Tradesperson smoothing an interior wall'],
-  ['Pipework installation', 'images/_9.jpg', 'White pipework and fittings on an interior wall'],
-  ['Painting', 'images/_10.jpg', 'Painter using a roller on a high interior wall'],
-  ['Surface preparation', 'images/_11.jpg', 'Close-up of sanding or preparation work'],
-  ['Cleaning', 'images/_12.jpg', 'Cleaner sanitising a bathroom fixture'],
-  ['Building fabric', 'images/_13.jpg', 'Detailed residential building frontage'],
-  ['Welding repair', 'images/_14.jpg', 'Welding sparks during metal repair work'],
-  ['Maintenance tools', 'images/_15.jpg', 'Trade tools prepared for property maintenance'],
-  ['Commercial cleaning', 'images/_16.jpg', 'Cleaning equipment in a commercial interior'],
-  ['Exterior cleaning', 'images/_17.jpg', 'Pressure washing an exterior wall surface'],
-  ['Renovation preparation', 'images/_18.jpg', 'Interior renovation space with decorating equipment'],
+  ['Floor preparation', 'images/work/work_01.jpg', 'Flooring installation work in progress inside a property'],
+  ['Floor fitting', 'images/work/work_02.jpg', 'Floor board being carefully fitted near a radiator'],
+  ['Floor layout', 'images/work/work_03.jpg', 'Flooring aligned and measured during installation'],
+  ['Detail fitting', 'images/work/work_04.jpg', 'Detailed floor fitting around the edge of a room'],
+  ['Installation progress', 'images/work/work_05.jpg', 'Installer working across a prepared floor area'],
+  ['Floor finishing', 'images/work/work_06.jpg', 'Flooring being measured and positioned for a clean finish'],
+  ['Pipe work setup', 'images/work/work_07.jpg', 'Tradesperson preparing equipment for pipe fitting work'],
+  ['Pipe fitting', 'images/work/work_08.jpg', 'Pipe fitting work carried out in a plant room setting'],
+  ['Industrial pipe work', 'images/work/work_09.jpg', 'Pipe fitting work beside large installed pipework'],
+  ['Welding work', 'images/work/work_10.jpg', 'Welding work being completed on installed pipework'],
+  ['Weld inspection', 'images/work/work_11.jpg', 'Close-up welding work with protective equipment'],
+  ['Pipe maintenance', 'images/work/work_12.jpg', 'Tradesperson checking pipework and fittings'],
+  ['Grinding and repair', 'images/work/work_13.jpg', 'Grinding and repair work on metal pipework'],
 ];
 
 const process = [
@@ -96,8 +91,6 @@ function App() {
   const [scrolled, setScrolled] = useState(false);
   const [activeImage, setActiveImage] = useState(null);
   const [formStatus, setFormStatus] = useState('');
-
-  const year = useMemo(() => new Date().getFullYear(), []);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 20);
@@ -176,8 +169,8 @@ function App() {
               <span>Clear communication</span>
             </div>
           </div>
-          <div className="hero-media" aria-label="Property improvement exterior">
-            <img src="images/_5.jpg" alt="Modern residential property exterior" />
+          <div className="hero-media" aria-label="Real flooring installation work">
+            <img src="images/work/work_06.jpg" alt="Real flooring installation work by Al & Ko Building LTD" />
             <div className="diagonal-panel"></div>
           </div>
         </section>
@@ -196,7 +189,7 @@ function App() {
                 The company brings multiple practical services together, helping customers discuss painting, decorating, tiling, welding, pipe fitting and cleaning requirements through one organised point of contact.
               </p>
             </div>
-            <img src="images/_18.jpg" alt="Interior renovation area prepared for decorating work" loading="lazy" />
+            <img src="images/work/work_13.jpg" alt="Real metal repair and pipework maintenance being completed" loading="lazy" />
           </div>
         </section>
 
@@ -237,15 +230,14 @@ function App() {
 
         <section className="section projects" id="projects">
           <div className="section-heading">
-            <p className="eyebrow">Our Services in Action</p>
-            <h2>Work areas and project settings</h2>
-            <p>Local photographs supplied for the website, grouped around the company services without repeating stock placeholders.</p>
+            <p className="eyebrow">Recent Work</p>
+            <h2>Work completed by the team</h2>
+            <p>Work photographs showing flooring, pipe fitting and welding tasks carried out on site.</p>
           </div>
           <div className="gallery">
             {gallery.map(([category, src, alt], index) => (
-              <button className="gallery-item" type="button" key={src} onClick={() => setActiveImage(index)}>
+              <button className="gallery-item" type="button" key={src} onClick={() => setActiveImage(index)} aria-label={category}>
                 <img src={src} alt={alt} loading="lazy" />
-                <span>{category}</span>
               </button>
             ))}
           </div>
@@ -356,7 +348,7 @@ function App() {
             <a key={id} href={`#${id}`}>{label}</a>
           ))}
         </nav>
-        <p>&copy; {year} Al &amp; Ko Building LTD. All rights reserved.</p>
+        <p>&copy; Al &amp; Ko Building LTD. All rights reserved.</p>
       </footer>
 
       {activeImage !== null && (
